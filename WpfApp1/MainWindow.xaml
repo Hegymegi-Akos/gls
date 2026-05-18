@@ -1,0 +1,34 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800"
+        Loaded="Window_Loaded">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*"/>
+            <ColumnDefinition Width="2*"/>
+        </Grid.ColumnDefinitions>
+        <DataGrid x:Name="dtgAdatok" SelectionChanged="dtgAdatok_SelectionChanged" ></DataGrid>
+        <StackPanel Grid.Column="1" Margin="10">
+            <Label Content="Dátum"></Label>
+            <TextBox x:Name="tbxdate"></TextBox>
+            <Label Content="Név"></Label>
+            <TextBox x:Name="tbxname"></TextBox>
+            <Label Content="Csomagok száma"></Label>
+            <TextBox x:Name="tbxpackages"></TextBox>
+            <Label Content="Fogyasztász (l/100km)"></Label>
+            <TextBox x:Name="tbxfogyaszt"></TextBox>
+            <Label Content="km"></Label>
+            <TextBox x:Name="tbxkm"></TextBox>
+            <Button x:Name="btnfelvitel" Content="Felvitel" Click="NewClick" Margin="0 10 0 0"/>
+            <Button x:Name="btnmodosit" Content="Módosítás" Click="btnmodosit_Click"/>
+            <Button x:Name="btnmentes" Content="Mentés" Click="btnmentes_Click"/>
+
+        </StackPanel>
+    </Grid>
+
+</Window>
